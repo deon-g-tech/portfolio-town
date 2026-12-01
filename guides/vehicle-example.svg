@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="96" viewBox="0 0 120 96">
+  <!-- House style for custom vehicles: side view facing right, ground = bottom edge,
+       transparent background, ink #1C1B1A, soft fills, faces in paper #FAF7F2,
+       every outline drawn twice (second pass slightly offset and lighter). -->
+  <g fill="none" stroke="#1C1B1A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- fills -->
+    <path d="M14 76 Q12 60 24 56 L52 55 Q60 58 60 70 L84 70 Q86 52 90 34 L96 33 Q95 56 98 76 Z" fill="#A8C8E8" stroke="none"/>
+    <path d="M22 54 Q36 49 52 52" stroke-width="6" stroke="#3A3836"/>
+    <!-- rider -->
+    <path d="M38 52 Q44 38 48 24"/>
+    <path d="M38 52 Q54 52 60 58 L66 70"/>
+    <path d="M47 30 Q70 30 92 31"/>
+    <circle cx="51" cy="15" r="8" fill="#FAF7F2"/>
+    <path d="M43 10 Q51 4 60 10"/>
+    <!-- body outline, pass one -->
+    <path d="M14 76 Q12 60 24 56 L52 55 Q60 58 60 70 L84 70 Q86 52 90 34 L96 33 Q95 56 98 76"/>
+    <path d="M90 34 L88 26 L100 24"/>
+    <circle cx="99" cy="40" r="2.5" fill="#FFF3B0"/>
+    <!-- wheels -->
+    <circle cx="28" cy="83" r="11" fill="#FAF7F2"/>
+    <circle cx="96" cy="83" r="11" fill="#FAF7F2"/>
+    <circle cx="28" cy="83" r="2" fill="#1C1B1A"/>
+    <circle cx="96" cy="83" r="2" fill="#1C1B1A"/>
+  </g>
+  <!-- pass two: the same outlines, offset and lighter, for the hand-drawn look -->
+  <g fill="none" stroke="#1C1B1A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".55" transform="translate(.9 .7)">
+    <path d="M14 76 Q13 61 24 57 L52 55 Q59 58 60 69 L84 71 Q86 51 91 35 L96 33 Q96 57 98 75"/>
+    <path d="M38 52 Q45 39 48 25"/>
+    <circle cx="51" cy="15" r="8.4"/>
+    <circle cx="28" cy="83" r="11.5"/>
+    <circle cx="96" cy="83" r="11.5"/>
+  </g>
+</svg>

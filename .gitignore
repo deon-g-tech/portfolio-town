@@ -1,0 +1,19 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# dependencies and logs
+node_modules/
+*.log
+
+# secrets
+.env
+.env.*
+
+# backups made by create-portfolio --force can hold personal data
+content.backup-*.js
+
+# personal Claude Code settings
+.claude/settings.local.json

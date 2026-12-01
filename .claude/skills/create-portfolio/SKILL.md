@@ -54,7 +54,7 @@ schools, studio for freelance work, and construction for current work.
 Rules:
 - Use only facts the user gave or that appear in their file. Do not invent dates, numbers, skills,
   employers or quotes. Leave a field out rather than guess.
-- The site is public. Leave out phone numbers, home addresses, personal email addresses, ID
+- Anyone shown the page can read it. Leave out phone numbers, home addresses, personal email addresses, ID
   numbers and anything that looks secret. If their résumé file contains these, do not link it as
   `owner.resume`; say why.
 - Keep summaries short and factual: two to four sentences built from the source's own claims.
@@ -88,14 +88,14 @@ main agent, not the helper.
 2. Save it to `docs/assets/vehicle.svg`.
 3. If the user gives their own picture instead, copy it into `docs/assets/` (PNG or WebP with a
    transparent background, facing right) and set `owner.vehicleImage` to its path. Look at it
-   first: it is published, so nothing private or copyrighted, like a brand logo or a character.
+   first: it appears on the page, so nothing private or copyrighted, like a brand logo or a character.
    Keep the drawing original even when they name a famous vehicle: draw that kind of vehicle,
    not the branded one.
 4. Check it in step 5 with a close-up screenshot of the vehicle on the road, travelling both
    ways. If it looks wrong (facing left, floating, too thin to read when small), fix the SVG.
 
 If they chose "later", skip the content and tell them the samples must be replaced before
-publishing.
+they show the site to anyone.
 
 ## 5. Check
 - `node scripts/check-content.mjs`: fix every error. Warnings about sample text must be zero
@@ -110,10 +110,6 @@ publishing.
 Tell the user:
 - what each building contains, and which facts you left out and why;
 - how to open it: `docs/index.html`;
-- how to change things: `/update-content add …` or `/update-content remove …`;
-- how to publish: `guides/deploy.md` (GitHub Pages from `main` / `docs`), then set
-  `owner.siteUrl` and add `docs/assets/og-image.png` for the LinkedIn preview;
-- how to share: `guides/share-on-linkedin.md`.
+- how to change things: `/update-content add …` or `/update-content remove …`.
 
-Do not commit, push or change GitHub settings unless the user asks. Before any git command, check
-that `git rev-parse --show-toplevel` is this project folder.
+Do not run git, commit, push or publish anything unless the user asks.

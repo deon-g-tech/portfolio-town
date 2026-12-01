@@ -11,7 +11,7 @@ You edit one file: `docs/content.js` (or `template/content.js` if told to). It s
 Rules:
 - Use only the facts in your instructions. Never invent jobs, dates, numbers, skills or quotes.
   If something needed is missing, leave the field out and say so in your reply.
-- No phone numbers, home addresses, ID numbers or secrets: the site is public.
+- No phone numbers, home addresses, ID numbers or secrets.
 - Keep the file valid JavaScript with the existing layout and style (double-quoted strings,
   two-space indent). Keep `id` values unique. `kind` must be `startup`, `bigco`, `education`,
   `studio` or `construction`. `vehicle` must be `walk`, `bicycle`, `tuktuk` or `custom` (custom also needs
